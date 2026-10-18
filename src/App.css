@@ -1,0 +1,33 @@
+/* App level layout & accessibility helpers */
+
+.skip-to-content {
+  position: absolute;
+  top: -60px;
+  left: 20px;
+  background-color: var(--accent-primary);
+  color: #FFFFFF;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-main);
+  font-size: 0.85rem;
+  font-weight: 600;
+  z-index: 10000;
+  transition: top 0.2s;
+  text-decoration: none;
+}
+
+.skip-to-content:focus {
+  top: 15px;
+}
+
+.portfolio-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: var(--bg-page);
+}
+
+main {
+  flex-grow: 1;
+}
